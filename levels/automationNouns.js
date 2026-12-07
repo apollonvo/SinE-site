@@ -53,13 +53,15 @@ function deal() {
 function pushNoun(stack) {
     const chosenCategory = random(actualNouns.length)
     const category = actualNouns[chosenCategory]
-    if(category[1]) {
+    let chosenNoun = choosing(category[1])
+    if(chosenNoun) {
         stack.push(category[0]);
-        stack.push(["noun", choosing(category[1])]);
+        stack.push(["noun", chosenNoun]);
+        output.innerText = chosenNoun
     } else {
-        actualNouns.splice(chosenCategory, 1)
-        pushNoun(stack)
-    }
+        actualNouns.splice(chosenCategory, 1);
+        pushNoun(stack);
+    };
 }
 
 function choosing(anArray) {
