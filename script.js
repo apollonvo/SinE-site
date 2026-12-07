@@ -28,9 +28,10 @@ function shift() {
 function logic() {
     cards = document.querySelectorAll("#wordbox > .space > span");
     cards.forEach((card) => {
-        card.addEventListener("pointerdown", PointerDown);
-        card.addEventListener("pointermove", PointerMove);
-        card.addEventListener("pointerup", PointerUp);
+        card.addEventListener('pointerdown', PointerDown);
+        card.addEventListener('pointermove', PointerMove);
+        card.addEventListener('pointerup', PointerUp);
+        card.addEventListener('pointercancel', PointerUp)
     })
     shift()
 }
@@ -45,7 +46,7 @@ function PointerDown(info) {
     above.appendChild(card)
     void card.offsetWidth
     card.classList.add("lifted");
-    above.style.translate = `${posx1 - cardwidth}px ${posy1 - cardheight}px`
+    above.style.transform = `translate(${posx1 - cardwidth}px, ${posy1 - cardheight}px)`
     let mouse = info.pointerId;
     card.setPointerCapture(mouse);
 }
