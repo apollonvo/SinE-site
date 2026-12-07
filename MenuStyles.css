@@ -1,0 +1,20 @@
+body {
+    background-color: black;
+}
+
+header {
+    font-size: 10vw;
+    display: block;
+    text-align: center;
+    color: red;
+    background-color: blue;
+    padding: 0.2em;
+    border-radius: 0.5em;
+}
+
+a {
+    color: wheat;
+    display: block;
+    font-size: 6vw;
+    margin: 0.3em;
+}

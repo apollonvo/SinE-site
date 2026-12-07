@@ -1,0 +1,123 @@
+body {
+    background-image: url("woodxy3.avif");
+    background-color: black;
+    font-size: 4vw;
+    text-align: center;
+    color: white;
+    user-select: none;
+}
+
+span {
+    display: inline-block;
+    background-color: antiquewhite;
+    width: 16vw;
+    height: 1.2em;
+    margin: 0.1em;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 0.4em;
+    vertical-align: middle;
+    transition-property: box-shadow, scale, translate;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-out;
+    scale: 1;
+}
+
+#wordbox {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.436);
+    margin: 0.3em;
+    padding: 0.1em 0.3em;
+    border: 3px dashed white;
+    cursor: grab;
+}
+
+.noun {
+    color:brown;
+}
+
+.pronoun {
+    color:blueviolet;
+}
+
+.beverb {
+    color:rgb(255, 0, 225);
+}
+
+.article {
+    color:black;
+}
+
+.space {
+    background-color: rgba(255, 255, 255, 0);
+    border: 2px dotted rgb(186, 186, 186);
+    position: relative;
+}
+
+.space > span {
+    position: absolute;
+    top: -1.5px;
+    left: -1.5px;
+    margin: 0;
+}
+
+#above {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.lifted {
+    cursor: grabbing;
+    box-shadow: 0.3em 0.3em 0.2em rgba(0, 0, 0, 0.6);
+    scale: 1.1;
+}
+
+.target {
+    scale: 1.2;
+    background-color: greenyellow;
+}
+
+
+#counter {
+    border: 1em, solid, black;
+    color: red;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+}
+
+dialog {
+    border: none;
+    background: none;
+    height: 100vh;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#nextbut {
+    border: none;
+    background: none;
+    width: 50vmin;
+    height: 50vmin;
+    border-radius: 50%;
+    transition-property: filter;
+    transition-duration: .2s;
+}
+
+#nextbut:focus {
+    outline: none;
+}
+
+#nextbut:hover {
+    filter: brightness(.75)
+}
+
+h1 {
+    user-select: none;
+    color: rgb(255, 128, 0);
+    font-size: 15vmin;
+    margin: 2vh
+}
