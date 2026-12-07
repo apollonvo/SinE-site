@@ -20,7 +20,7 @@ span {
     border: 2px solid rgb(0, 0, 0);
     border-radius: 0.4em;
     vertical-align: middle;
-    transition-property: box-shadow, scale, translate;
+    transition-property: box-shadow, scale;
     transition-duration: 0.1s;
     transition-timing-function: ease-out;
     scale: 1;
@@ -49,6 +49,10 @@ span {
 
 .article {
     color:black;
+}
+
+.adjective {
+    color: orange;
 }
 
 .space {
