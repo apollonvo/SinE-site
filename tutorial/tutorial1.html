@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tutorial1</title>
+    <link rel="stylesheet" href="../styles.css">
+    <meta name="answer" content="This is a receipt">
+    <link rel="next" href="tutorial2.html">
+    <style>
+        #cursor {
+            position: absolute;
+            pointer-events: none;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div id="sentence">
+        <span class="pronoun">This</span>
+        <span class="beverb">is</span>
+        <span class="article">a</span>
+        <span class="space"></span>
+    </div>
+    <div id="wordbox">
+        <span class="space">
+            <span class="noun">receipt</span>
+        </span>
+    </div>
+
+    <img id="cursor" src="MyCursor.svg" alt="cursor" width="50vw" height="50vw">
+
+    <div id="output"></div>
+    <div id="above"></div>
+</body>
+<script src="../script.js"></script>
+<script src="tutscript.js"></script>
+</html>
