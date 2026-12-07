@@ -57,7 +57,6 @@ function pushNoun(stack) {
     if(chosenNoun) {
         stack.push(category[0]);
         stack.push(["noun", chosenNoun]);
-        output.innerText = chosenNoun
     } else {
         actualNouns.splice(chosenCategory, 1);
         pushNoun(stack);
