@@ -19,7 +19,7 @@ function shift() {
             const allCards = Array.from(space.children)
             for (let which = 0; which < allCards.length; which++) {
                 const shift = (which * 0.4) + "vw";
-                allCards[which].style.translate = `${shift} -${shift}`;
+                allCards[which].style.transform = `translate(${shift}, -${shift})`;
             };
         };
     });
@@ -59,7 +59,7 @@ function PointerMove(info) {
         posx2 = info.clientX;
         posy2 = info.clientY;
 
-        card.style.translate = `${posx2 - posx1}px ${posy2 - posy1}px`;
+        card.style.transform = `translate(${posx2 - posx1}px, ${posy2 - posy1}px)`;
 
         const elements = document.elementsFromPoint(posx2, posy2);
         let tag = true;
@@ -154,5 +154,5 @@ function stack(slot, card) {
     slot.appendChild(card);
     const stackHeight = slot.children.length - 1
         , shift = (stackHeight * 0.4) + "vw";
-    card.style.translate = `${shift} -${shift}`;
+    card.style.transform = `translate(${shift}, -${shift})`;
 }
