@@ -41,12 +41,12 @@ function PointerDown(info) {
 
     posx1 = info.clientX
     posy1 = info.clientY
-    let cardwidth = (card.getBoundingClientRect().width / 2)
-      , cardheight = (card.getBoundingClientRect().height / 2)
+    let cardwidth = (card.getBoundingClientRect().width / 4)
+      , cardheight = (card.getBoundingClientRect().height / 4)
     above.appendChild(card)
     void card.offsetWidth
     card.classList.add("lifted");
-    above.style.transform = `translate(${posx1 - cardwidth}px, ${posy1 - cardheight}px)`
+    above.style.transform = `translate(${(posx1 - cardwidth)}px, ${posy1 - cardheight}px)`
     let mouse = info.pointerId;
     card.setPointerCapture(mouse);
 }
@@ -59,7 +59,7 @@ function PointerMove(info) {
         posx2 = info.clientX;
         posy2 = info.clientY;
 
-        card.style.transform = `translate(${posx2 - posx1}px, ${posy2 - posy1}px)`;
+        card.style.transform = `translate(${(posx2 / 1.1) - posx1}px, ${(posy2 / 1.1) - posy1}px)`;
 
         const elements = document.elementsFromPoint(posx2, posy2);
         let tag = true;
